@@ -1,0 +1,10 @@
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40
+peft>=0.10
+accelerate>=0.30
+timm>=0.9
+einops
+opencv-python-headless
+jsonlines
+tensorboard
