@@ -1,0 +1,6 @@
+{
+  "optimizer_steps": 1000,
+  "micro_steps": 16000,
+  "elapsed_seconds": 11022.895715730265,
+  "cuda_peak_bytes": 17429064704
+}

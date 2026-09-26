@@ -85,7 +85,7 @@ class SparseOpenVLAPolicy:
                 self.checkpoint / segmentation["checkpoint"],
                 device=segmenter_device,
                 points_per_side=segmentation["points_per_side"],
-                points_per_batch=segmentation["points_per_batch"],
+                points_per_batch=int(__import__("os").environ.get("DFA_PPB", segmentation["points_per_batch"])),
             )
         else:
             self.proposal_backend = NullProposalBackend()
