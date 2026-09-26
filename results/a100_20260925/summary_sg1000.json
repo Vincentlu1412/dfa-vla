@@ -1,0 +1,58 @@
+{
+ "name": "sg1000",
+ "n": 32,
+ "success": 3,
+ "by_level": {
+  "0": [
+   0,
+   8
+  ],
+  "3": [
+   1,
+   8
+  ],
+  "5": [
+   2,
+   8
+  ],
+  "8": [
+   0,
+   8
+  ]
+ },
+ "errors": [],
+ "episodes": [
+  {"scene": "task00_seed7_ep000_d0", "task": 0, "ep": 0, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep000_d3", "task": 0, "ep": 0, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep000_d5", "task": 0, "ep": 0, "level": 5, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep000_d8", "task": 0, "ep": 0, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep001_d0", "task": 0, "ep": 1, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep001_d3", "task": 0, "ep": 1, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep001_d5", "task": 0, "ep": 1, "level": 5, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task00_seed7_ep001_d8", "task": 0, "ep": 1, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep000_d0", "task": 1, "ep": 0, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep000_d3", "task": 1, "ep": 0, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep000_d5", "task": 1, "ep": 0, "level": 5, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep000_d8", "task": 1, "ep": 0, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep001_d0", "task": 1, "ep": 1, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep001_d3", "task": 1, "ep": 1, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep001_d5", "task": 1, "ep": 1, "level": 5, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task01_seed7_ep001_d8", "task": 1, "ep": 1, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep000_d0", "task": 2, "ep": 0, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep000_d3", "task": 2, "ep": 0, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep000_d5", "task": 2, "ep": 0, "level": 5, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep000_d8", "task": 2, "ep": 0, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep001_d0", "task": 2, "ep": 1, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep001_d3", "task": 2, "ep": 1, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task02_seed7_ep001_d5", "task": 2, "ep": 1, "level": 5, "success": true, "steps": 84, "status": "completed"},
+  {"scene": "task02_seed7_ep001_d8", "task": 2, "ep": 1, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task03_seed7_ep000_d0", "task": 3, "ep": 0, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task03_seed7_ep000_d3", "task": 3, "ep": 0, "level": 3, "success": true, "steps": 109, "status": "completed"},
+  {"scene": "task03_seed7_ep000_d5", "task": 3, "ep": 0, "level": 5, "success": true, "steps": 135, "status": "completed"},
+  {"scene": "task03_seed7_ep000_d8", "task": 3, "ep": 0, "level": 8, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task03_seed7_ep001_d0", "task": 3, "ep": 1, "level": 0, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task03_seed7_ep001_d3", "task": 3, "ep": 1, "level": 3, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task03_seed7_ep001_d5", "task": 3, "ep": 1, "level": 5, "success": false, "steps": 220, "status": "completed"},
+  {"scene": "task03_seed7_ep001_d8", "task": 3, "ep": 1, "level": 8, "success": false, "steps": 220, "status": "completed"}
+ ]
+}

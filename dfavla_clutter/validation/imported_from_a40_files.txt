@@ -1,0 +1,7 @@
+imported_from_a40:
+total 0
+-rw-rw-rw- 1 nobody nogroup 0 Sep 25 09:27 SHA256SUMS.txt
+-rw-rw-rw- 1 nobody nogroup 0 Sep 25 09:27 mobile_sam_latency_a40.json
+-rw-rw-rw- 1 nobody nogroup 0 Sep 25 09:27 rho05_final_checkpoint.tgz
+-rw-rw-rw- 1 nobody nogroup 0 Sep 25 09:27 rho05_train.jsonl
+-rw-rw-rw- 1 nobody nogroup 0 Sep 25 09:27 sam_vit_h_latency_a40.json

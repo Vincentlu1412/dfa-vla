@@ -1,0 +1,25 @@
+{
+  "protocol": "libero-clean-v10",
+  "suite": "libero_goal",
+  "task_ids": [
+    0
+  ],
+  "seeds": [
+    7
+  ],
+  "episodes_per_task_seed": 1,
+  "levels": [
+    0
+  ],
+  "env_seed": 0,
+  "max_steps": 300,
+  "settle_steps": 10,
+  "policy_resolution": 256,
+  "frame_resolution": 1024,
+  "frame_steps": [
+    0,
+    300
+  ],
+  "distractor_physics": "anchored_collidable",
+  "placement_clearance_m": 0.025
+}

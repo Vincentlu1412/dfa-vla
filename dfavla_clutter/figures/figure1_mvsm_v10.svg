@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="432pt" viewBox="0 0 864 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-20T22:17:39.029598</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 864 432 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.2772 262.0206 
+L 134.8308 262.0206 
+Q 141.1164 262.0206 141.1164 255.8322 
+L 141.1164 174.0078 
+Q 141.1164 167.8194 134.8308 167.8194 
+L 27.2772 167.8194 
+Q 20.9916 167.8194 20.9916 174.0078 
+L 20.9916 255.8322 
+Q 20.9916 262.0206 27.2772 262.0206 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #e8f0fa; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 170.4492 176.0706 
+L 323.3988 176.0706 
+Q 329.6844 176.0706 329.6844 169.8822 
+L 329.6844 67.4298 
+Q 329.6844 61.2414 323.3988 61.2414 
+L 170.4492 61.2414 
+Q 164.1636 61.2414 164.1636 67.4298 
+L 164.1636 169.8822 
+Q 164.1636 176.0706 170.4492 176.0706 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #e7f3ef; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 369.4932 176.0706 
+L 546.8868 176.0706 
+Q 553.1724 176.0706 553.1724 169.8822 
+L 553.1724 67.4298 
+Q 553.1724 61.2414 546.8868 61.2414 
+L 369.4932 61.2414 
+Q 363.2076 61.2414 363.2076 67.4298 
+L 363.2076 169.8822 
+Q 363.2076 176.0706 369.4932 176.0706 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #e7f3ef; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 170.4492 378.9126 
+L 323.3988 378.9126 
+Q 329.6844 378.9126 329.6844 372.7242 
+L 329.6844 253.0818 
+Q 329.6844 246.8934 323.3988 246.8934 
+L 170.4492 246.8934 
+Q 164.1636 246.8934 164.1636 253.0818 
+L 164.1636 372.7242 
+Q 164.1636 378.9126 170.4492 378.9126 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #e7f3ef; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 369.4932 378.9126 
+L 546.8868 378.9126 
+Q 553.1724 378.9126 553.1724 372.7242 
+L 553.1724 253.0818 
+Q 553.1724 246.8934 546.8868 246.8934 
+L 369.4932 246.8934 
+Q 363.2076 246.8934 363.2076 253.0818 
+L 363.2076 372.7242 
+Q 363.2076 378.9126 369.4932 378.9126 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #e7f3ef; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 592.9812 268.8966 
+L 826.2468 268.8966 
+Q 832.5324 268.8966 832.5324 262.7082 
+L 832.5324 108.6858 
+Q 832.5324 102.4974 826.2468 102.4974 
+L 592.9812 102.4974 
+Q 586.6956 102.4974 586.6956 108.6858 
+L 586.6956 262.7082 
+Q 586.6956 268.8966 592.9812 268.8966 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #fff2d7; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 139.393248 199.304001 
+Q 152.639344 165.070695 165.280254 132.401437 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 160.317216 136.914558 
+L 165.280254 132.401437 
+L 165.912928 139.07974 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 139.458041 244.261979 
+Q 152.639459 275.083734 165.161433 304.363532 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 165.560477 297.667208 
+L 165.161433 304.363532 
+L 160.0438 300.026503 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 329.242188 122.094 
+Q 346.449291 122.094 361.979343 122.094 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 355.979343 119.094 
+L 361.979343 122.094 
+L 355.979343 125.094 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 329.242188 314.622 
+Q 346.449291 314.622 361.979343 314.622 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 355.979343 311.622 
+L 361.979343 314.622 
+L 355.979343 317.622 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 552.216746 126.864477 
+Q 569.933553 142.7216 586.400736 157.460268 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 583.930697 151.223369 
+L 586.400736 157.460268 
+L 579.929193 155.69416 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 551.634142 309.39974 
+Q 569.934387 273.365239 587.475251 238.82601 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 582.083586 242.817243 
+L 587.475251 238.82601 
+L 587.433238 245.534083 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 707.868 268.488841 
+Q 707.868 275.771002 707.868 281.376111 
+" clip-path="url(#p1eef54554f)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 710.868 275.376111 
+L 707.868 281.376111 
+L 704.868 275.376111 
+z
+" clip-path="url(#p1eef54554f)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #203248; font: 700 20px 'DejaVu Sans'; text-anchor: start" x="19.944" y="25.83" transform="rotate(-0 19.944 25.83)">MVSM   |   Global context and mask guided local features</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #203248; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="81.054" y="198.126056" transform="rotate(-0 81.054 198.126056)">RGB frame</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(48.2615 220.554812)">224 x 224</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(44.883531 237.087563)">policy view</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #203248; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="246.924" y="91.548056" transform="rotate(-0 246.924 91.548056)">Shared DINOv2</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(194.494391 124.290813)">ViT-L/14   frozen</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(194.600016 140.823563)">16 x 16 patches</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #203248; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="458.19" y="91.548056" transform="rotate(-0 458.19 91.548056)">Global tokens</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(421.261875 124.290813)">256 x 1024</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(382.262891 140.823563)">patch xyxy coordinates</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #203248; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="246.924" y="277.200056" transform="rotate(-0 246.924 277.200056)">MobileSAM</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(191.665875 310.271437)">frozen automatic</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(192.042672 326.804188)">mask generation</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(184.659078 343.336937)">M &lt;= 16 proposals</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #203248; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="458.19" y="277.200056" transform="rotate(-0 458.19 277.200056)">Local tokens</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(394.751016 310.271437)">mask / crop / resize</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(409.09875 326.804188)">shared DINOv2</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(389.792734 343.336937)">mean pool each crop</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #203248; font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="709.614" y="132.804056" transform="rotate(-0 709.614 132.804056)">Project and locate</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(615.904312 174.799063)">concatenate 256 + M tokens</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(644.153922 191.331813)">linear 1024 -&gt; 4096</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(637.795094 207.864563)">+ linear xyxy -&gt; 4096</text>
+    <text style="fill: #203248; font: 13px 'DejaVu Sans'" transform="translate(610.720562 224.397313)">trainable projection + position</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #203248; font: 14px 'DejaVu Sans'" transform="translate(637.479719 305.821062)">V: (256 + M) x 4096</text>
+    <text style="fill: #203248; font: 14px 'DejaVu Sans'" transform="translate(626.556437 321.498)">to the DFAF prefix filter</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #6d8194; font: 12px 'DejaVu Sans'; text-anchor: start" x="23.436" y="410.886" transform="rotate(-0 23.436 410.886)">No detected masks: use global tokens only.  M counts proposals; K counts retained tokens.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1eef54554f">
+   <rect x="12.96" y="8.64" width="838.08" height="412.56"/>
+  </clipPath>
+ </defs>
+</svg>

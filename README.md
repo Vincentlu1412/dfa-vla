@@ -94,3 +94,7 @@ figure.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Clutter pilot code and results (2026-09)
+- `dfavla_clutter/`: current adapter, training, clutter-evaluation and latency code (package `dfavla`).
+- `results/a100_20260925/`: raw A100 evaluation records and `RESULTS.md` (honest summary; DFA-VLA run incomplete).

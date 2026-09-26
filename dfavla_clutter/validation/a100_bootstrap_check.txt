@@ -1,0 +1,41 @@
+Fri Sep 25 09:16:26 UTC 2026
+/workspace/DFA-VLA
+Fri Sep 25 09:16:26 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.126.16             Driver Version: 580.126.16     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:07:00.0 Off |                    0 |
+| N/A   31C    P0             62W /  400W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Python 3.10.12
+Filesystem                            Size  Used Avail Use% Mounted on
+f38e98a6-e017-4fe9-b77d-015e6ea0d115  1.0P     0  1.0P   0% /workspace
+total 54
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 .
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 ..
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 .github
+-rw-rw-rw- 1 nobody nogroup  103 Sep 25 09:16 .gitignore
+-rw-rw-rw- 1 nobody nogroup 3083 Sep 25 09:16 README.md
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 checkpoints
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 configs
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 dfavla
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 docs
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 figures
+-rw-rw-rw- 1 nobody nogroup 1149 Sep 25 09:16 pyproject.toml
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 runs
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 scripts
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 tests
+drwxrwxrwx 2 nobody nogroup 4096 Sep 25 09:16 validation

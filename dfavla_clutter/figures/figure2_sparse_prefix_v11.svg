@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="432pt" viewBox="0 0 864 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-21T22:08:41.299465</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 864 432 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.2772 193.2606 
+L 176.7348 193.2606 
+Q 183.0204 193.2606 183.0204 187.0722 
+L 183.0204 88.0578 
+Q 183.0204 81.8694 176.7348 81.8694 
+L 27.2772 81.8694 
+Q 20.9916 81.8694 20.9916 88.0578 
+L 20.9916 187.0722 
+Q 20.9916 193.2606 27.2772 193.2606 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #e8f0fa; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 215.8452 193.2606 
+L 379.2708 193.2606 
+Q 385.5564 193.2606 385.5564 187.0722 
+L 385.5564 88.0578 
+Q 385.5564 81.8694 379.2708 81.8694 
+L 215.8452 81.8694 
+Q 209.5596 81.8694 209.5596 88.0578 
+L 209.5596 187.0722 
+Q 209.5596 193.2606 215.8452 193.2606 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #e8f0fa; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 418.3812 193.2606 
+L 567.8388 193.2606 
+Q 574.1244 193.2606 574.1244 187.0722 
+L 574.1244 88.0578 
+Q 574.1244 81.8694 567.8388 81.8694 
+L 418.3812 81.8694 
+Q 412.0956 81.8694 412.0956 88.0578 
+L 412.0956 187.0722 
+Q 412.0956 193.2606 418.3812 193.2606 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #fff2d7; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 613.9332 193.2606 
+L 826.2468 193.2606 
+Q 832.5324 193.2606 832.5324 187.0722 
+L 832.5324 88.0578 
+Q 832.5324 81.8694 826.2468 81.8694 
+L 613.9332 81.8694 
+Q 607.6476 81.8694 607.6476 88.0578 
+L 607.6476 187.0722 
+Q 607.6476 193.2606 613.9332 193.2606 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #e8f0fa; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 27.2772 378.9126 
+L 176.7348 378.9126 
+Q 183.0204 378.9126 183.0204 372.7242 
+L 183.0204 266.8338 
+Q 183.0204 260.6454 176.7348 260.6454 
+L 27.2772 260.6454 
+Q 20.9916 260.6454 20.9916 266.8338 
+L 20.9916 372.7242 
+Q 20.9916 378.9126 27.2772 378.9126 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #e7f3ef; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 418.3812 378.9126 
+L 567.8388 378.9126 
+Q 574.1244 378.9126 574.1244 372.7242 
+L 574.1244 266.8338 
+Q 574.1244 260.6454 567.8388 260.6454 
+L 418.3812 260.6454 
+Q 412.0956 260.6454 412.0956 266.8338 
+L 412.0956 372.7242 
+Q 412.0956 378.9126 418.3812 378.9126 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #e7f3ef; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 613.9332 378.9126 
+L 826.2468 378.9126 
+Q 832.5324 378.9126 832.5324 372.7242 
+L 832.5324 266.8338 
+Q 832.5324 260.6454 826.2468 260.6454 
+L 613.9332 260.6454 
+Q 607.6476 260.6454 607.6476 266.8338 
+L 607.6476 372.7242 
+Q 607.6476 378.9126 613.9332 378.9126 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #fff2d7; stroke: #6d8194; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 182.574778 137.9088 
+Q 196.288896 137.9088 208.325963 137.9088 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 202.325963 134.9088 
+L 208.325963 137.9088 
+L 202.325963 140.9088 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 385.110778 137.9088 
+Q 398.824896 137.9088 410.861963 137.9088 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 404.861963 134.9088 
+L 410.861963 137.9088 
+L 404.861963 140.9088 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 573.682188 137.9088 
+Q 590.889291 137.9088 606.419343 137.9088 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 600.419343 134.9088 
+L 606.419343 137.9088 
+L 600.419343 140.9088 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 181.836905 292.442242 
+Q 222.479409 242.424728 262.064325 193.708755 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 255.952318 196.47342 
+L 262.064325 193.708755 
+L 260.608853 200.257159 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 182.307454 320.495547 
+Q 297.55732 253.769794 411.355833 187.884324 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 404.660173 188.294356 
+L 411.355833 187.884324 
+L 407.666463 193.486872 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 719.94656 191.505078 
+Q 617.076985 226.952661 515.792966 261.853881 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 522.442987 262.735482 
+L 515.792966 261.853881 
+L 520.488259 257.062824 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 573.682188 319.4352 
+Q 590.889291 319.4352 606.419343 319.4352 
+" clip-path="url(#p07dccbc786)" style="fill: none; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 600.419343 316.4352 
+L 606.419343 319.4352 
+L 600.419343 322.4352 
+z
+" clip-path="url(#p07dccbc786)" style="fill: #203248; stroke: #203248; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #203248; font: 700 19px 'DejaVu Sans'; text-anchor: start" x="19.944" y="25.83" transform="rotate(-0 19.944 25.83)">DFA-VLA sparse prefix while retaining OpenVLA action decoding</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="102.006" y="111.796134" transform="rotate(-0 102.006 111.796134)">Visual candidates</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(62.558062 143.719515)">N = 256 + M</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(25.990469 158.77136)">pretrained 4096-D space</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="297.558" y="111.796134" transform="rotate(-0 297.558 111.796134)">Retrieve Top-K</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(240.603062 136.193592)">signed cosine(V, t)</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(257.285609 151.245438)">default K = 5</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(225.583719 166.297283)">restore candidate order</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="493.11" y="111.796134" transform="rotate(-0 493.11 111.796134)">Scalar gates</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(424.959656 136.193592)">alpha initialized at rho</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(426.852562 151.245438)">F = alpha * Vselected</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(434.002906 166.297283)">gate target penalty</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="720.09" y="111.796134" transform="rotate(-0 720.09 111.796134)">OpenVLA prefix layout</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(632.287172 143.719515)">[BOS ; F ; remaining prompt]</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(637.711406 158.77136)">original action token labels</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="102.006" y="290.572134" transform="rotate(-0 102.006 290.572134)">Instruction</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(31.857906 318.407592)">input embeddings only</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(26.315484 333.459437)">exclude BOS and actions</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(54.643312 348.511283)">masked mean t</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="493.11" y="290.572134" transform="rotate(-0 493.11 290.572134)">LLaMA 2 7B</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(431.875531 318.407592)">frozen base weights</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(444.777031 333.459437)">rank-8 q/v LoRA</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(419.849953 348.511283)">causal action-token loss</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #203248; font: 700 14.5px 'DejaVu Sans'; text-anchor: middle" x="720.09" y="290.572134" transform="rotate(-0 720.09 290.572134)">Action output</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(645.004719 318.407592)">original OpenVLA tokens</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(643.042234 333.459437)">checkpoint normalization</text>
+    <text style="fill: #203248; font: 12.2px 'DejaVu Sans'" transform="translate(638.558734 348.511283)">LIBERO gripper conversion</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #203248; font: 14px 'DejaVu Sans'; text-anchor: start" x="198.036" y="242.424" transform="rotate(-0 198.036 242.424)">t</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #203248; font: 14px 'DejaVu Sans'; text-anchor: start" x="309.78" y="259.614" transform="rotate(-0 309.78 259.614)">t</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #6d8194; font: 11.3px 'DejaVu Sans'; text-anchor: start" x="23.436" y="415.6992" transform="rotate(-0 23.436 415.6992)">Matched controls: published OpenVLA | LoRA-dense | LoRA-sparse-global | DFA-VLA.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p07dccbc786">
+   <rect x="12.96" y="8.64" width="838.08" height="412.56"/>
+  </clipPath>
+ </defs>
+</svg>

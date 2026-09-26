@@ -1,0 +1,31 @@
+{
+ "protocol": "libero-spatial-anchored-clutter-v1",
+ "suite": "libero_spatial",
+ "task_ids": [
+  3
+ ],
+ "seeds": [
+  7
+ ],
+ "episodes_per_task_seed": 2,
+ "levels": [
+  0,
+  3,
+  5,
+  8
+ ],
+ "env_seed": 0,
+ "max_steps": 220,
+ "settle_steps": 10,
+ "policy_resolution": 256,
+ "frame_resolution": 1024,
+ "frame_steps": [
+  0,
+  50,
+  100,
+  150,
+  220
+ ],
+ "distractor_physics": "anchored_collidable",
+ "placement_clearance_m": 0.025
+}

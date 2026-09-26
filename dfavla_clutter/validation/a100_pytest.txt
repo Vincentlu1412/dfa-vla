@@ -1,0 +1,12 @@
+...........................................                              [100%]
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.10/dist-packages/_pytest/cacheprovider.py:475
+  /usr/local/lib/python3.10/dist-packages/_pytest/cacheprovider.py:475: PytestCacheWarning: could not create cache path /workspace/DFA-VLA/.pytest_cache/v/cache/nodeids: [Errno 1] Operation not permitted: '/workspace/DFA-VLA/pytest-cache-files-8_8hwzxq'
+    config.cache.set("cache/nodeids", sorted(self.cached_nodeids))
+
+../../usr/local/lib/python3.10/dist-packages/_pytest/stepwise.py:51
+  /usr/local/lib/python3.10/dist-packages/_pytest/stepwise.py:51: PytestCacheWarning: could not create cache path /workspace/DFA-VLA/.pytest_cache/v/cache/stepwise: [Errno 1] Operation not permitted: '/workspace/DFA-VLA/pytest-cache-files-azp0jks9'
+    session.config.cache.set(STEPWISE_CACHE_DIR, [])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+43 passed, 2 warnings in 11.54s

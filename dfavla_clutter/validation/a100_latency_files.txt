@@ -1,0 +1,8 @@
+checkpoints:
+total 39M
+-rw-rw-rw- 1 nobody nogroup 39M Sep 25 09:22 mobile_sam.pt
+
+runs/latency_20260925:
+total 153K
+-rw-rw-rw- 1 nobody nogroup 5.5K Sep 25 09:23 mobile_sam_a100.json
+-rw-rw-rw- 1 nobody nogroup 148K Sep 25 09:22 test_frame.png

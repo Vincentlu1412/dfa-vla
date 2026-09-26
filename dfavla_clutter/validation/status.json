@@ -1,0 +1,78 @@
+{
+  "date": "2026-09-22",
+  "method_version": "DFA-VLA-v11-openvla-prefix",
+  "unit_tests_passed": 42,
+  "unit_test_warnings": 0,
+  "warnings": null,
+  "python_compile": "pass",
+  "v11_expected_trainable_parameters": 4218881,
+  "v10_historical_trainable_parameters": 5273607,
+  "real_simulator_smoke_checks": [
+    {
+      "suite": "libero_spatial",
+      "levels": [
+        0
+      ],
+      "status": "ready",
+      "count": 1,
+      "plan_hash": "67ea906be44adbc06c5873240097768747209c9c1415866493cdea39dc2e9063",
+      "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    },
+    {
+      "suite": "libero_object",
+      "levels": [
+        0
+      ],
+      "status": "ready",
+      "count": 1,
+      "plan_hash": "da5988abd47d7ec9f85aba4aa88883580b92c056363f4aa5d8e3c1a6e7124fbe",
+      "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    },
+    {
+      "suite": "libero_goal",
+      "levels": [
+        0
+      ],
+      "status": "ready",
+      "count": 1,
+      "plan_hash": "10529660a793d925aa112f3a4f0456313bd4610576cc3472e92a8ce3b93eb8e7",
+      "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    },
+    {
+      "suite": "libero_10",
+      "levels": [
+        0
+      ],
+      "status": "ready",
+      "count": 1,
+      "plan_hash": "003d92743be79e0b66bb1aad195d0a998f4271d73292823ac3c11d5e4c8a2a3c",
+      "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    },
+    {
+      "suite": "libero_spatial",
+      "levels": [
+        0,
+        3,
+        5,
+        8
+      ],
+      "status": "ready",
+      "count": 4,
+      "plan_hash": "66d1b5103bb2ccf9a0da6fc3fc7800a1bc854c09e6d185292aec0f201ff13eb8",
+      "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    }
+  ],
+  "real_policy_rollouts": 0,
+  "gpu_training_runs": 0,
+  "gpu_latency_measurements": 0,
+  "source_documents_sha256": {
+    "Revised_DFA-VLA_v9_highlighted.docx": "dd077cdff55479d6eeeff0779deb006dbf59081150f0e138868a78eb6fb2b15b",
+    "Message_Templates_for_Tao.docx": "30d8c547a83f5767a4d766cd7a05327c8868e8768ab35a4bc4f86ed867bb86f2"
+  },
+  "paper_pdf_pages_reviewed": 7,
+  "paper_pdf_structure_verified": true,
+  "docx_structure_verified": true,
+  "docx_native_render_verified": false,
+  "docx_native_render_error": "Word COM 0x80070520; WSL LibreOffice E_ACCESSDENIED; no local soffice.exe available",
+  "validation_sequence": "42 tests passed in one full run; compileall passed; Goal K sensitivity dry-run expanded 2/5/10/20/all"
+}

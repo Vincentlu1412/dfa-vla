@@ -1,0 +1,5 @@
+torch 2.2.0+cu121 True NVIDIA A100-SXM4-80GB
+transformers 4.40.1
+timm 0.9.10
+peft 0.11.1
+cv2 4.11.0
