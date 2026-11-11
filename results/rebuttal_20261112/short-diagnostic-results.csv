@@ -1,0 +1,4 @@
+config,optimizer_steps,action_ce,token_acc,mean_bin_error,local_fraction_of_prefix,local_position_weight_norm,optimizer_steps_with_nonzero_local_gradient
+dfa5,50,3.128451862721704e-05,1.0,0.0,0.0,0.0,0
+dfa32,50,2.5110115529969335e-05,1.0,0.0,0.0,0.0,0
+forced5,50,3.174460289301351e-05,1.0,0.0,0.2,0.24799828231334686,50
